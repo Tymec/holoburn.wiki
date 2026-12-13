@@ -1,0 +1,52 @@
+Press **Settings** at the top. Changes are saved as you make them, except on **Security**. The **?** next to each setting explains it.
+
+## Defaults
+
+The starting values for new discs. Set these first:
+
+| Setting | Recommended |
+|---|---|
+| **Default Disc Preset** | Your own [calibrated preset](Calibration) |
+| **Show All Presets** | Off, unless you use discs other than Verbatim AZO DVD-R |
+| Pattern, background and detail | Ladder, Darkest, 0.05 mm. This is the same as **Dark Field**. |
+| **Default Viewing Distance** | 40 cm |
+| **Default Views** and **Default Turn Step** | 3 and 6° |
+
+**Default Burn Settings** are explained in [Burn and view](Burning-and-Viewing#burn-settings). **Spindle Calibration Defaults** fill in the [calibration wizard](Calibration).
+
+## Appearance
+
+- **Theme Mode** and **Color Scheme** change the look.
+- **3D Model Preview Quality** only affects the preview on your screen. Lower it if turning a model is slow. The disc stays the same.
+- **Model Optimization Budget** sets the size that [Optimize for Holo](3D-Models#mesh-budget) reduces a model to.
+
+## Library & AI
+
+- **AI Photo-to-Depth:** how [depth maps](Photos-and-Depth) are made, and an optional Hugging Face token.
+- **AI Providers (BYOK):** your own accounts for [generating images and models](Asset-Library#generate-with-ai).
+- **Sketchfab Importer:** the [browser script](Asset-Library#import-from-sketchfab).
+
+## Assistants & Worker
+
+- Keys for [AI assistants](AI-Assistants) and [scripts](REST-API), and the log of what they did.
+- The [render worker](Render-Worker).
+
+## Security
+
+A [site password and a Burn PIN](Security). These are saved with their own buttons.
+
+## Data & Backup
+
+- **Download Backup (.zip)** saves the settings, batches and presets. It does not contain your models, projects or ISOs. See [Backup and upgrade](Backup-and-Upgrade).
+- **Reset to Factory Defaults** resets the settings only.
+
+## Container settings
+
+These are set under `environment:` in `docker-compose.yaml`. Run `docker compose up -d` after a change.
+
+| Variable | Default | What it does |
+|---|---|---|
+| `DISC_DEVICE` | `/dev/sr0` | The burner to use. |
+| `HOLOBURN_PUBLIC_URL` | The address in your browser | The address to show in setup steps, for use behind a proxy. |
+| `HF_TOKEN` | Empty | A Hugging Face token, if you don't want to enter it in the app. |
+| `HOLOBURN_DATA_DIR` | `/data` | The data folder inside the container. Normally you change the volume instead. |
