@@ -14,7 +14,7 @@ Press **Import Asset** and choose the type.
 | **Tilt Set (1–4)** | Images for a [tilt disc](Tilt). |
 | **Stereo (SBS / L+R)** | A 3D photo, as one file or two. |
 | **Multi-Angle (2–7)** | Pictures of the same thing from different angles. |
-| **Frames → Animation** | 2 to 36 images joined into a GIF for a [zoetrope](Zoetrope). |
+| **Animation** | A video, GIF or animated WebP, or a ZIP or set of images joined into a GIF, for a [zoetrope](Zoetrope). |
 | **From URL** | A direct download link to a file, up to 250 MB. The address must be public, not on your own network. |
 | **AI Generate** | New images or models from a text prompt. See [below](#generate-with-ai). |
 
