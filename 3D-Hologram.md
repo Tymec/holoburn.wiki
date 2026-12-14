@@ -1,6 +1,6 @@
 This is the main kind of disc. Each of your eyes gets its own picture, so you see an object with real depth, and it turns when you move your head sideways.
 
-![The 3D Hologram tab: source and settings on the left, disc preview and view angles on the right](https://raw.githubusercontent.com/Tymec/holoburn/main/docs/assets/wiki-hologram.webp)
+![The 3D Hologram tab: disc preview and view angles in the middle, source and settings on the right](https://raw.githubusercontent.com/Tymec/holoburn/main/docs/assets/wiki-hologram.webp)
 
 ## Make one
 
