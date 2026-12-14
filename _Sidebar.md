@@ -28,6 +28,7 @@
 **Discs and drives**
 
 - [Discs](Discs)
+- [Tested discs](Tested-Discs)
 - [Supported drives](Supported-Drives)
 - [Blu-ray](Blu-ray)
 - [Batches](Batches)
