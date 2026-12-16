@@ -4,7 +4,7 @@ No. You need an ordinary DVD burner, but not every model gives timing that is cl
 
 ### Does it run on Windows or macOS?
 
-Yes, for designing. The container can't reach a disc drive there, so you [build the disc image](Getting-Started#design-without-a-drive) and [burn it with another program](Burning-and-Viewing#burn-on-another-computer). To burn and calibrate from HoloBurn, run it on Linux. You can use the web page from any computer.
+Yes, for designing. The container can't reach a disc drive there, so you [build the disc image](Getting-Started#windows-design-in-holoburn-burn-with-another-program) and [burn it with another program](Burning-and-Viewing#burn-on-another-computer). To burn and calibrate from HoloBurn, run it on Linux. You can use the web page from any computer.
 
 ### Can it damage my drive or my player?
 
@@ -33,6 +33,10 @@ No. HoloBurn makes DVD and BD-R images only.
 ### Why is every DVD image the same size?
 
 The picture covers the disc, so the image has to fill the disc, even for a small design.
+
+### Can HoloBurn recognise a disc I burned?
+
+Yes, if it was burned from this version on. A tiny ID at the rim of the disc names the image and the burn. Put the disc in the drive and HoloBurn finds the log entry and the result. See [Disc ID](Disc-ID). Older discs and BD-R have none.
 
 ### Is my data sent anywhere?
 

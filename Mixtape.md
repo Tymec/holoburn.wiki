@@ -17,6 +17,17 @@ Files need real space on the disc, and the hologram can't use that space. HoloBu
 
 **Auto-embed stays on for every new disc until you turn it off.** Turn it off when you are done.
 
+## Add music and video
+
+Under **Add and convert**, pick one audio or video file and press **Convert and add**. HoloBurn makes it smaller and easier to play, then adds it to the list. A long conversion runs in the background, and you can press **Cancel**. When it is done the page says what happened, for example "Added 'Song.mp3': 9.40 MB to 3.10 MB (192 kbps)".
+
+- **Music** becomes an MP3. **Video** becomes an MP4 (H.264 picture, AAC sound).
+- **Quality** starts on **Fit the room left**. HoloBurn picks the best quality that still fits in the space the disc has left. Or pick a fixed quality (128, 192 or 320 kbps for music, 1000, 2000 or 4000 kbps for video). For video you can also pick the **Picture size** (480p, 720p or 1080p). A video is never made bigger than it already is.
+- If a video is too long to fit the space that is left, HoloBurn says so and adds nothing. Remove some files or shorten the video.
+- **Playlist (playlist.m3u)** is on by default. When the Audio folder has two or more MP3s, the disc gets a playlist of them in name order, and the viewing guide lists the tracks. Turn it off if you don't want one.
+
+This makes a data disc with MP3 and MP4 files. It is **not** a DVD-Video disc. A computer and most phones and media players play it. A stand-alone DVD player only plays it if it can read MP3 or MP4 files from a data disc, and many can't.
+
 ## Add files to a finished disc image
 
 You don't have to rebuild a hologram to add files. Under **Apply Mixtape to an Existing Hologram ISO**, pick the ISO and press **Splice into ISO**. The **Mixtape** button on **ISOs & Burn** brings you to the same place.
@@ -27,7 +38,7 @@ If the disc's picture would end up under the data ring, or the disc has more tha
 
 ## Disc ID
 
-On a DVD, HoloBurn keeps the last few sectors of the disc (about 0.16 mm at the rim) free of files and writes a small disc ID there. The same ID is at the end of the volume label, for example `HOLOBURN_MIXTAPE HB-ABCDEFGH`, so a computer shows it too. Adding a Mixtape to a finished disc image keeps the ID the image already has. Blu-ray discs don't have one yet.
+On a DVD, HoloBurn keeps the last few sectors of the disc (a short arc of the outermost track) free of files and writes a small disc ID there, as long as the disc image has nothing else in them (if it does, there is no ID and HoloBurn says so). The same ID is at the end of the volume label, for example `HOLOBURN_MIXTAPE HB-ABCDEFGH`, so a computer shows it too. Adding a Mixtape to a finished disc image keeps the ID the image already has. Blu-ray discs don't have one yet. More in [Disc ID](Disc-ID).
 
 ## Settings
 
@@ -36,6 +47,20 @@ On a DVD, HoloBurn keeps the last few sectors of the disc (about 0.16 mm at the 
 | **Data Ring Placement** | Outer Rim | One millimetre at the rim holds 2.4 times as much as one at the hub. Use **Inner Hub Ring** if your picture has to reach the edge. |
 | **Include Hologram Viewing Guide** | On | Adds a text file that tells people how to light the disc. |
 | **Target Folder** | Auto-Sort by File Type | Choose a folder yourself if the sorting isn't what you want. |
+
+## How much music or video fits
+
+The data ring is a band at the rim, and a band at the rim is big: the disc holds data by area, so the outermost millimetres hold the most. How much is left depends on how far out your hologram reaches. The default 26 mm wide picture reaches about 54 mm and leaves about 700 MB. The panel's **Plays For** line shows how long the files you added would play. Estimates for a 120 mm DVD-R (4.7 GB):
+
+| Hologram reaches out to | Room for data | MP3, 128 kbps | MP3, 320 kbps | Video, 2 Mbps |
+|---|---|---|---|---|
+| 50 mm | about 1.4 GB | about 25 h | about 10 h | about 1.6 h |
+| 52 mm | about 1.1 GB | about 20 h | about 8 h | about 1.2 h |
+| 54 mm | about 750 MB | about 13 h | about 5 h | about 0.8 h |
+| 56 mm | about 380 MB | about 7 h | about 2.6 h | about 0.4 h |
+| 57 mm | about 190 MB | about 3.4 h | about 1.3 h | about 0.2 h |
+
+Take the music from the MP3 column, since MP3 is the format that every player and computer opens. Video needs a big disc: for a whole film, a smaller hologram or a Blu-ray disc is the way. The numbers are calculated from the disc's geometry. A test disc with data up to the very rim (4 MP3 files at 57.4 mm and 120 MB of padding behind them) read back without a single error, so the table's 57 mm row holds. An earlier disc had unreadable spots at the rim (probably that one disc's edge), so keep a copy of anything important.
 
 ## Limits
 

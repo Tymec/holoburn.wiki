@@ -32,6 +32,7 @@
 - [Supported drives](Supported-Drives)
 - [Blu-ray](Blu-ray)
 - [Batches](Batches)
+- [Disc ID](Disc-ID)
 
 **Run HoloBurn**
 
