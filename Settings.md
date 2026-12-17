@@ -57,6 +57,7 @@ A [site password and a Burn PIN](Security). These are saved with their own butto
 
 - **Download Backup (.zip)** saves the settings, batches and presets. It does not contain your models, projects or ISOs. See [Backup and upgrade](Backup-and-Upgrade).
 - **Reset to Factory Defaults** resets the settings only.
+- The result of the [drive test and setup](Calibration#the-drive-record) (what the tray can do, what the drive writes, its speeds) is not a setting. It is stored with the drive, in `tray_caps.json` in the data folder, so Reset to Factory Defaults leaves it alone.
 
 The version next to the title, at the top of every page, opens the changelog, licences and source.
 
