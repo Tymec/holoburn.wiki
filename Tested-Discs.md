@@ -2,10 +2,12 @@ Which blank discs show a hologram, and how bright it is next to Verbatim AZO DVD
 
 ## Works
 
-| Disc | Type | Media ID | Against Verbatim AZO | Drive | Reported by | Speed | Settings |
-|---|---|---|---|---|---|---|---|
-| Verbatim AZO DVD-R | DVD-R | MCC 03RG20 | The reference | PIONEER BD-RW BDR-UD03 | maintainer |  |  |
-| Verbatim DVD-R Life Series | DVD-R | CMC MAG. AM3 | Not compared | HL-DT-ST DVDRAM SP80NB80 | netham45 ([#16](https://github.com/Tymec/holoburn/issues/16)) | 4x | Tilt, 4 images, default settings, smaller picture; own calibration converted from a DiscImageStudio profile |
+| Disc | Type | Media ID | Against Verbatim AZO | Drive | Reported by |
+|---|---|---|---|---|---|
+| Verbatim AZO DVD-R | DVD-R | MCC 03RG20 | The reference | PIONEER BD-RW BDR-UD03 | maintainer |
+| Verbatim DVD-R Life Series | DVD-R | CMC MAG. AM3 | Not compared | HL-DT-ST DVDRAM SP80NB80 | netham45 ([#16](https://github.com/Tymec/holoburn/issues/16)) |
+
+- **Verbatim DVD-R Life Series**: Speed: 4x · Settings: Tilt, 4 images, default settings, smaller picture; own calibration converted from a DiscImageStudio profile
 
 ## Faint
 

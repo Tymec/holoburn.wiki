@@ -12,9 +12,11 @@ Calibration, burn and a visible hologram, all confirmed.
 
 Someone got it working, but the report is missing a step.
 
-| Drive | Firmware | Interface | Disc | Calibration | Hologram | Reported by | Notes |
-|---|---|---|---|---|---|---|---|
-| HL-DT-ST DVDRAM SP80NB80 | RF02 | USB | Verbatim DVD-R Life Series (CMC MAG. AM3) | Not tested | ✅ Yes | netham45 ([#16](https://github.com/Tymec/holoburn/issues/16)) | Slim portable drive (sold as LG Slim Portable DVD Writer), used from the Docker image on Windows with the drive attached to WSL through usbipd. Burned with a preset converted from a DiscImageStudio profile, not with a HoloBurn calibration. |
+| Drive | Firmware | Interface | Disc | Calibration | Hologram | Reported by |
+|---|---|---|---|---|---|---|
+| HL-DT-ST DVDRAM SP80NB80 | RF02 | USB | Verbatim DVD-R Life Series (CMC MAG. AM3) | Not tested | ✅ Yes | netham45 ([#16](https://github.com/Tymec/holoburn/issues/16)) |
+
+- **HL-DT-ST DVDRAM SP80NB80**: Slim portable drive (sold as LG Slim Portable DVD Writer), used from the Docker image on Windows with the drive attached to WSL through usbipd. Burned with a preset converted from a DiscImageStudio profile, not with a HoloBurn calibration.
 
 ## My drive isn't listed
 
