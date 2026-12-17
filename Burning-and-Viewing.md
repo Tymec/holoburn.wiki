@@ -31,13 +31,27 @@ The tray never moves while a burn or calibration is running: Eject and Close are
 
 | Button | What it does |
 |---|---|
-| **Reopen** | Opens the design again with all its settings, so you can change something and rebuild. |
+| **Reopen** | Opens the design again with all its settings, so you can change something and rebuild. After the ISO was deleted this button is called **Rebuild**. |
 | **Mixtape** | Adds normal files to this disc image. See [Mixtape](Mixtape). |
 | **.holoburn** | Saves the design as one small file. See [Projects](Projects). |
 | **Download** | Saves the ISO to your computer. |
 | **Viewing Key & Instructions** | Opens the exact light position and viewing steps for this disc. |
 
 Delete the images you have burned to save [disk space](Getting-Started#what-you-need). You can always rebuild a design from its project.
+
+### Clean ISOs
+
+**Clean ISOs** at the top of the tab does that for you. It shows how much room the ISOs take (and the **Max ISO Storage** limit from [Settings](Settings#build-limits)) and how much cleaning would free. After you confirm, it deletes the ISO files that were **burned** (a good burn is in the batch history) and that HoloBurn can **rebuild exactly**: the project is saved, and the library asset, the disc preset and any custom shader it used are still there. ISOs that were never burned are kept.
+
+These are never deleted, and the open card says why:
+
+- Test, calibration, hand-made and older ISOs, because they have no project.
+- Discs with Mixtape files, and holograms from two pictures, from a separate depth map or from multi-angle frames, because the project does not keep every input.
+- Discs whose asset, preset or shader you deleted.
+
+A cleaned entry stays in the list as **ISO deleted**, with its preview, disc ID and burn history. **Rebuild** opens the project; press Generate to make the ISO again. The new ISO is a new entry with a new disc ID, and the old entry stays next to it. A rebuild uses today's asset and preset, so it only matches the first build if you did not change them since.
+
+To do this after every burn, turn on **Delete the ISO after a successful burn** in [Settings](Settings#build-limits).
 
 ## View a hologram
 
@@ -71,9 +85,9 @@ The 3D effect works sideways. Moving up and down changes the colours, not the an
 
 ## Log the result
 
-When a burn ends, HoloBurn adds the disc to the [Batches](Batches) log as **Good**. That only means the burn finished. If the hologram is poor, change it to **Bad Holo**. After a few discs you can see which settings work.
+When a burn ends, HoloBurn adds the disc to the [Batches](Batches) log as **Good**. That only means the burn finished. If the hologram is poor, [change it to **Bad Holo**](Batches#rate-your-discs). After a few discs you can see which settings work.
 
-Each burn also gets a serial of its own, written at the rim of the disc. Later you can put the disc in the drive and HoloBurn finds this log entry. See [Disc ID](Disc-ID).
+Each burn also gets a serial of its own, written at the rim of the disc. See [Disc ID](Disc-ID).
 
 ## Burn on another computer
 
