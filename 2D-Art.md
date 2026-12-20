@@ -15,13 +15,13 @@ This draws one black and white picture across the whole data side of the disc. I
 - **Drag** the picture to move it. It moves in whole millimetres; hold Alt for finer steps.
 - **Scroll** on the preview to resize it.
 - **Ctrl+scroll** zooms the view, the middle button drags it and double-click goes back.
-- Under **Layout** you can type the size, rotation and position. **Size** is the longer side of the picture: 116 mm reaches both edges of the disc.
+- Under **Layout** you can type the size, rotation and position. **Size** is the longer side of the picture: 116 mm reaches both edges of a DVD. On a CD the picture area is the 115 mm data ring, so the starting size is 113.6 mm (it follows the preset).
 - **Repeat** tiles the picture over the whole disc (**Grid**) or places copies around the hub (**Ring**). Where copies overlap, the later one covers the earlier one.
-- **Reset layout** goes back to one centred picture, 116 mm wide.
+- **Reset layout** goes back to one centred picture at the starting size (116 mm on a DVD, 113.6 mm on a CD).
 
 ## Full-disc collage
 
-For a disc covered in characters or stickers, make one square picture with the whole collage and keep the size at 116 mm. Bold white outlines on black read best. For a repeating pattern, use one small picture with **Grid**.
+For a disc covered in characters or stickers, make one square picture with the whole collage and keep the size at the starting size (116 mm on a DVD, 113.6 mm on a CD). Bold white outlines on black read best. For a repeating pattern, use one small picture with **Grid**.
 
 ## Prepare the image
 
@@ -32,6 +32,10 @@ For a disc covered in characters or stickers, make one square picture with the w
 - Photos rarely work. If you try one, turn on **Grey shades** and increase the contrast a lot first.
 
 **Invert Preview Only (not the disc) only changes the preview.** To get an inverted disc, invert the image in an image editor before you import it.
+
+## On a CD
+
+2D art also works on CD-R and CD-RW. Make the CD batch the active one and choose its CD preset under **Disc Preset**. The picture is flat, as on a DVD, but expect lower contrast. The form notes this under the source image: plain grey-on-dye contrast, best under one bright light, and 4 tone levels (Shades) are untested on CD. Bold black and white shapes and line art suit a CD best. The "measured" preview of a CD is approximate: it lays out the disc a little differently (16 sectors more) than the finished image. See [CD-R and CD-RW](Discs#cd-r-and-cd-rw).
 
 ## Calibration matters here
 

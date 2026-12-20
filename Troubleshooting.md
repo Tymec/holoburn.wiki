@@ -75,7 +75,7 @@ The bottom of the left menu shows `No drive` when the container can't see the dr
 
 ## The burn is refused or fails
 
-- **Refused before it starts:** HoloBurn doesn't accept the disc, or the ISO is for another type of disc. [What HoloBurn accepts](Discs#what-holoburn-accepts) explains why.
+- **Refused before it starts:** the disc is not blank, or the ISO is for another type of disc. [What HoloBurn accepts](Discs#what-holoburn-accepts) explains why.
 - **Fails at the start:** try another blank, then the other **Burner Engine** in [Settings](Burning-and-Viewing#burn-settings).
 - **"Insert a blank disc" with a disc that is not blank:** the disc carries a HoloBurn [disc ID](Disc-ID), so it has been burned. The message says which disc it is.
 - **Fails halfway:** check the USB cable and power. The disc is lost. Check the cable and the power supply before you use the next disc.

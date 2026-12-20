@@ -34,6 +34,8 @@ You don't have to rebuild a hologram to add files. Under **Apply Mixtape to an E
 
 **Update this ISO (safe copy)** changes the ISO itself. It needs free disk space equal to the ISO while it works. Turn it off to keep the original and write a second ISO.
 
+A **CD** cannot be spliced, because the engine writes a CD's filesystem together with the picture. Splicing into a CD image builds the disc again instead: the same picture, the same disc preset and the same disc ID, with the Mixtape files in the data ring. It takes a few seconds and the same free disk space. If the picture is no longer stored with the image, HoloBurn says so, and the disc has to be rebuilt from its project.
+
 If the disc's picture would end up under the data ring, or the disc has more than one copy of a hologram, the button is turned off and a message says why. Switch **Data Ring Placement**, remove some files, or rebuild the disc with a smaller picture. Discs built with HoloBurn 1.6.0 or older didn't record the picture's size, so HoloBurn assumes the largest it could be. Rebuild one from its saved project for an exact check. 2D Art fills the whole disc, so it isn't blocked: the ring replaces the edge of the artwork.
 
 ## Disc ID
@@ -61,6 +63,8 @@ The data ring is a band at the rim, and a band at the rim is big: the disc holds
 | 57 mm | about 190 MB | about 3.4 h | about 1.3 h | about 0.2 h |
 
 Take the music from the MP3 column, since MP3 is the format that every player and computer opens. Video needs a big disc: for a whole film, a smaller hologram or a Blu-ray disc is the way. The numbers are calculated from the disc's geometry. A test disc with data up to the very rim (4 MP3 files at 57.4 mm and 120 MB of padding behind them) read back without a single error, so the table's 57 mm row holds. An earlier disc had unreadable spots at the rim (probably that one disc's edge), so keep a copy of anything important.
+
+On a CD the same ring holds much less, because the whole disc is about 700 MB. It is enough for a few songs next to a [2D picture](Discs#cd-r-and-cd-rw), not for video.
 
 ## Limits
 

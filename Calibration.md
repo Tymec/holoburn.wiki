@@ -2,7 +2,7 @@ A hologram only works if every piece of data lands at the right spot on the disc
 
 - It costs **one blank disc per spindle**.
 - Plan about an hour. Most of it is the burn.
-- The wizard is for DVD. For Blu-ray, see [Blu-ray](Blu-ray).
+- The wizard is for DVD. For Blu-ray, see [Blu-ray](Blu-ray). For CD, see [Calibrate a CD](#calibrate-a-cd).
 
 Calibrate before your second disc, and whenever you open a new spindle.
 
@@ -48,13 +48,29 @@ Leave the read speeds empty unless a step fails.
 
 Set **Disc type** (top right of the card) to **BD-R**. It is chosen for you from the disc in the drive. The BD-R page has no steps: **Measure this BD-R** reads the disc that is in the drive and saves a measured BD-R preset.
 
-- The disc must hold data. A written picture disc works, and so does the burned calibration disc. A blank BD-R has nothing to time, so HoloBurn asks you to burn one first.
-- It takes about 20 minutes. Leave the disc in the drive. The default read speed is **1x**. If a read does not give a usable result, HoloBurn tries the other speed by itself and says so in the log.
-- A result is accepted when the disc is a Blu-ray, the inner radius is 23 to 25 mm, the track pitch is 0.31 to 0.33 um, at least 8 mm of the disc was measured and the fit is good. If not, the card says why in plain words. The usual cause is a disc that cannot be timed in zones (a picture or other data that is not plain, or a drive that changes speed): use a disc with plain data or try again.
+- The disc must hold data. A written picture disc works, and so does the burned calibration disc. A blank disc has nothing to read. A blank of a stock with a burn-verified preset (CMC MAG BA5 and CN2, Verbatim IMf and MKM 003, Ritek BR3) gets that preset. Any other blank: burn the calibration disc first.
+- How it measures: a Blu-ray drive reads the inner part of the disc at constant linear speed, which hides the angle. From about 37.5 mm outward it spins at a constant 2500 rpm. HoloBurn first reads that outer part at full speed, where disc-probe's angle ladder reads exact angles, as on a DVD. It fits the spiral and extends it over the whole layer. If that read gives no usable result, it times the disc in zones at 1x, which gives the spiral's shape only.
+- Pioneer drives (BDR-UD03, BDR-UD04 and others) ship in QuietMode, which caps the spin. HoloBurn switches the drive to Performance mode before measuring (`cdvdcontrol --pio-quiet perf`). The drive keeps the setting.
+- It takes about 10 minutes. Leave the disc in the drive.
+- A result is accepted when the disc is a Blu-ray, the inner radius is 23 to 25 mm, the track pitch is 0.31 to 0.33 um, at least 8 mm of the disc was measured and the fit is good. If not, the card says why in plain words. When the measurement fails on a stock with a burn-verified preset, that preset is used instead, and the log says so.
 - The preset is saved as `bdr-<media ID>-measured` (the date when the drive does not give the media ID), shows in the preset list and is set on the active batch.
-- The preset says how far it can be trusted: for example "shape measured over 38-49 mm; scale and twist not verified". The outer radius is worked out from the pitch, not measured. Use a calibration disc to check scale and twist.
+- The preset says what was measured, for example "spiral measured from exact read angles over 39-57 mm". The radius scale assumes the standard 74.5 nm channel bit. The angles, which place the picture, do not depend on it.
 
-Assistants use `calibrate` with `action: geo` and `media: bdr` (it is the default when a BD-R is in the drive). The same is `POST /api/calibrate/geo` with the form field `media` (`dvd` or `bdr`).
+Assistants use `calibrate` with `action: geo` and `media: bdr` (it is the default when a BD-R is in the drive). The same is `POST /api/calibrate/geo` with the form field `media` (`dvd`, `bdr` or `cd`).
+
+## Calibrate a CD
+
+Set **Disc type** to **CD-R**. It is chosen for you from the disc in the drive, and the active batch should be a CD batch. The wizard has the same five steps as for DVD, with a CD measuring image of the size of your blank:
+
+1. **Generate random-cd.iso.** Put a blank CD-R from the spindle in the drive and press **Refresh** first: the image is the disc's capacity (read from its ATIP) less 246 sectors the disc needs to close, about 700 MB: 359,600 sectors on an 80 minute blank with an ATIP capacity of 359,846. The batch's saved capacity is replaced by what the disc in the drive reads, and HoloBurn tells you when they differ. Without a known capacity HoloBurn asks you to insert the blank and refresh.
+2. **Burn Calibration Disc.** HoloBurn burns `random-cd.iso` with xorriso (growisofs cannot write CD), at the lowest speed your drive offers.
+3. **Timing** and 4. **Geometry.** Both measure the burned disc in the drive. Geometry needs a disc that holds data, so it refuses a blank one. The read speed fields here are for the CD only (blank means the default, 8x); a DVD speed such as 5540 kB/s is ignored on a CD.
+5. **Export.** HoloBurn saves a measured CD preset (default name `calibrated-cdr`) and sets it on the active batch, which is then marked calibrated. The quadratic fit is not offered for CD.
+
+- The preset shows in the preset list and is offered for [2D art](2D-Art), [Zoetrope](Zoetrope) and [Mixtape](Mixtape), the kinds of disc a CD can hold.
+- There is no eye pair to find afterwards, so the left/right section is hidden for a CD batch. [Find your best eye pair](#find-your-best-eye-pair) only applies to DVD and Blu-ray discs.
+
+See [CD-R and CD-RW](Discs#cd-r-and-cd-rw) for what a CD can show.
 
 ## Use the preset
 
@@ -68,7 +84,7 @@ The **Disc Presets** card lists all presets. You can rename, share, back up or d
 
 ## Find your best eye pair
 
-This step is only for holograms with **exactly two views**. Each eye gets its own pattern, and there are five pairs of patterns to choose from. Which pair separates your eyes best depends on the disc and the burner.
+This step is only for holograms with **exactly two views**, on DVD and Blu-ray discs. A CD batch has no eye pair. Each eye gets its own pattern, and there are five pairs of patterns to choose from. Which pair separates your eyes best depends on the disc and the burner.
 
 ![The card on Drive & Calibrate where you save the best of the five tiles](https://raw.githubusercontent.com/Tymec/holoburn/main/docs/assets/wiki-eye-tiles.webp)
 

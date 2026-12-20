@@ -1,4 +1,4 @@
-Which blank discs show a hologram, and how bright it is next to Verbatim AZO DVD-R, the disc HoloBurn was developed with. To choose what to buy, see [Discs](Discs).
+Which blank discs show a hologram, and how bright it is next to Verbatim AZO DVD-R, the disc HoloBurn was developed with. CD-R and CD-RW hold [2D pictures only](Discs#cd-r-and-cd-rw), so their result is about the 2D picture. To choose what to buy, see [Discs](Discs).
 
 ## Works
 
@@ -18,6 +18,16 @@ None reported yet.
 ## No hologram
 
 None reported yet.
+
+## Not burned yet
+
+Discs that a drive has read, with no burn to judge yet.
+
+| Disc | Type | Media ID | Result | Drive | Reported by |
+|---|---|---|---|---|---|
+| Verbatim Extra Protection CD-R | CD-R | ATIP 97:26:66 | 2D picture, untested | PIONEER BD-RW BDR-UD03 | maintainer |
+
+- **Verbatim Extra Protection CD-R**: Notes: 700 MB, 80 min, rated 52x. The drive reads no media ID from it, so the ATIP lead-in start is given instead. Not burned yet.
 
 ## My disc isn't listed
 
