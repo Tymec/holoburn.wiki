@@ -37,7 +37,7 @@ CDs are supported for 2D pictures: [2D art](2D-Art), [Zoetrope](Zoetrope) and [M
 
 The steps are the same as for any other disc:
 
-1. Set up the drive once. The [drive setup](Calibration#test-your-drive) covers CD and lists the CD speeds your drive offers.
+1. Set up the drive once. The [drive setup](Calibration#set-up-your-drive) covers CD and lists the CD speeds your drive offers.
 2. Create a [batch](Batches) for the spindle. Its disc kind is CD.
 3. [Calibrate the disc](Calibration#calibrate-a-cd). This measures the geometry of your CDs and saves a CD preset.
 4. Build a 2D Art or Zoetrope disc with that preset.

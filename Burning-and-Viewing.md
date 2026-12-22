@@ -12,7 +12,7 @@ HoloBurn [checks the disc](Discs#what-holoburn-accepts) first. The type of disc 
 
 If you burned this image before, the confirmation shows **Burned before** with the date and the result. It is a warning, not a stop.
 
-A CD is burned with xorriso at one of the CD speeds your drive offers. At 2x a DVD takes about half an hour. Wait until the console says the job is done. Don't eject, cancel or unplug the drive: a stopped burn always ruins the disc.
+A CD is burned with xorriso at one of the CD speeds your drive offers. At 2x a DVD takes about half an hour. Wait until the console says the job is done. Don't eject, cancel or unplug the drive: a stopped burn always ruins the disc. Only one burn can be started at a time: the next one is accepted when the drive is free again.
 
 ### Burn settings
 
@@ -24,7 +24,7 @@ They are under **Settings > Defaults > Default Burn Settings**.
 | **Write Speed** | 2x | Slow burns make sharper marks. |
 | **Eject When Finished** | On | Opens the tray after a burn that finished well, with either engine. It stays closed after a failed or cancelled burn, and after the calibration burn, because that disc is read next. This is only the default: an assistant or script can set `eject_after` for a single burn. |
 
-The tray never moves while a burn or calibration is running: Eject and Close are greyed with the name of the job. Whether your drive can open and close its tray by command is tested once, on the [Calibration](Calibration#test-your-drive) page.
+The tray never moves while a burn or calibration is running: Eject and Close are greyed with the name of the job. Whether your drive can open and close its tray by command is tested once, on the [Calibration](Calibration#set-up-your-drive) page.
 
 ### The other buttons
 
